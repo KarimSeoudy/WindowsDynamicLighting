@@ -191,7 +191,7 @@ const USB_Descriptor_Device_t PROGMEM DeviceDescriptor =
 
 	.VendorID               = 0x03EB,
 	.ProductID              = 0x204F,
-	.ReleaseNumber          = VERSION_BCD(1,0,4),
+	.ReleaseNumber          = VERSION_BCD(1,0,5),
 
 	.ManufacturerStrIndex   = STRING_ID_Manufacturer,
 	.ProductStrIndex        = STRING_ID_Product,
