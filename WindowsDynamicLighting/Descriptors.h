@@ -38,6 +38,7 @@
 			STRING_ID_Language     = 0,
 			STRING_ID_Manufacturer = 1,
 			STRING_ID_Product      = 2,
+			STRING_ID_Serial       = 3, /**< Serial Number string ID */
 		};
 
 	/* Macros: */

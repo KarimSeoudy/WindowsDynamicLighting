@@ -203,7 +203,7 @@ bool CALLBACK_HID_Device_CreateHIDReport(USB_ClassInfo_HID_Device_t* const HIDIn
 		report->BoundingBoxWidthInMicrometers   = 1000000; // 1 meter strip
 		report->BoundingBoxHeightInMicrometers  = 10000;   // 10 mm
 		report->BoundingBoxDepthInMicrometers   = 5000;    // 5 mm
-		report->LampArrayKind                   = 3;       // 3 = LampArrayKindChassis
+		report->LampArrayKind                   = 5;       // 5 = LampArrayKindScene
 		report->MinUpdateIntervalInMicroseconds = 16000;   // ~60 FPS
 
 		*ReportSize = sizeof(LampArrayAttributesReport_t);

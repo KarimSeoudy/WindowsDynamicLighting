@@ -9,5 +9,6 @@
 *.map
 *.bak
 *.class
+obj/
 Documentation/
 node_modules/
